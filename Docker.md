@@ -1,5 +1,5 @@
 # Self-Hosting with Docker
-https://hub.docker.com/r/wupasscat/continent-bot
+https://hub.docker.com/r/wupasscat/continentbot
 
 |Contents
 --- |
@@ -15,7 +15,7 @@ docker run -d --name continent-bot \
     -e DISCORD_TOKEN=discord bot token \
     -e CENSUS_API_KEY=s:example \
     -e GUILD_IDS= \
-    wupasscat/continent-bot:latest
+    wupasscat/continentbot:latest
 ```
 ### Environment Variables:
 - `DISCORD_TOKEN` found in the "Bot" section of your Discord application

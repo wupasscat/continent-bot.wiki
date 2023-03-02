@@ -37,8 +37,18 @@ docker run -d --name continent-bot \
 ### Prerequisites:
 - Docker ([install guide](https://docs.docker.com/engine/install/))
 - Docker compose ([install guide](https://docs.docker.com/compose/install/))
-- Discord application with bot ([create one here](https://discord.com/developers/applications))
+- Discord application with bot ([create one here](https://discord.com/developers/applications))  
+
+From [docker-compose.yml](https://github.com/wupasscat/continent-bot/blob/main/docker-compose.yml):
 ```docker
-coming soon!
+version: '3.4'
+services:
+    continentbot:
+        container_name: continent-bot
+        environment:
+            - DISCORD_TOKEN=discord bot token
+            - CENSUS_API_KEY=s:example
+            - GUILD_IDS=None
+        image: 'wupasscat/continentbot:latest'
 ```
 

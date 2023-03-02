@@ -61,3 +61,16 @@ services:
     >**Note:**  
     >You can leave this blank if you want the bot's commands to work in all servers but you may have to wait up to 1 hour before you can use them.
 
+<br />
+
+***
+
+<br />
+
+## Unraid
+### Prerequisites:
+- Unraid Community Apps (CA) plugin ([install guide](https://forums.unraid.net/topic/38582-plug-in-community-applications/))
+
+[Template support thread](https://forums.unraid.net/topic/135184-support-wupasscats-template-repository)
+
+More coming soon

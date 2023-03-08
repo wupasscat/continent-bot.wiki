@@ -20,7 +20,7 @@ https://hub.docker.com/r/wupasscat/continentbot
 docker run -d --name continent-bot \
     -e DISCORD_TOKEN=discord bot token \
     -e CENSUS_API_KEY=s:example \
-    -e GUILD_IDS= \
+    -e LOG_LEVEL=INFO \
     wupasscat/continentbot:latest
 ```
 ### Environment Variables:
@@ -29,9 +29,6 @@ docker run -d --name continent-bot \
     > **Note:**  
     >You can use the default value `s:example` for testing but you will be limited to 10 requests per minute.  
     >It is recommended that you apply for a service ID [here](https://census.daybreakgames.com/#devSignup)
-- `GUILD_IDS` The IDs of the Discord servers the bot will be in.  
-    > **Note:**  
-    >You can leave this blank if you want the bot's commands to work in all servers but you may have to wait up to 1 hour before you can use them.
 
 <br />
 
@@ -54,7 +51,7 @@ services:
         environment:
             - DISCORD_TOKEN=discord bot token
             - CENSUS_API_KEY=s:example
-            - GUILD_IDS=None
+            - LOG_LEVEL=INFO
         image: 'wupasscat/continentbot:latest'
 ```
 ### Environment Variables:
@@ -63,9 +60,6 @@ services:
     >**Note:**  
     >You can use the default value `s:example` for testing but you will be limited to 10 requests per minute.  
     >It is recommended that you apply for a service ID [here](https://census.daybreakgames.com/#devSignup)
-- `GUILD_IDS` The IDs of the Discord servers the bot will be in.  
-    >**Note:**  
-    >You can leave this blank if you want the bot's commands to work in all servers but you may have to wait up to 1 hour before you can use them.
 
 <br />
 
@@ -89,9 +83,6 @@ services:
     >**Note:**  
     >You can use the default value `s:example` for testing but you will be limited to 10 requests per minute.  
     >It is recommended that you apply for a service ID [here](https://census.daybreakgames.com/#devSignup)
-- "Guild IDs" The IDs of the Discord servers the bot will be in.  
-    >**Note:**  
-    >You can leave this blank if you want the bot's commands to work in all servers but you may have to wait up to 1 hour before you can use them.
 
 <br />
 
@@ -132,16 +123,14 @@ services:
     # .env
     DISCORD_TOKEN=your discord bot token
     API_KEY=s:example
-    GUILD_IDS=None
+    LOG_LEVEL=INFO
     ```
     - `DISCORD_TOKEN` found in the "Bot" section of your Discord application
     - `API_KEY` Daybreak Games Census API service ID  
     >**Note:**  
     >You can use the default value `s:example` for testing but you will be limited to 10 requests per minute.  
     >It is recommended that you apply for a service ID [here](https://census.daybreakgames.com/#devSignup)
-    - `GUILD_IDS` The IDs of the Discord servers the bot will be in.  
-    >**Note:**  
-    >You can leave this blank if you want the bot's commands to work in all servers but you may have to wait up to 1 hour before you can use them.
+    
 4. Run script
     ```bash
     python3 -m bot.py
